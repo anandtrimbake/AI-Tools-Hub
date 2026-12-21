@@ -104,6 +104,7 @@ Run powerful AI models on your own hardware for maximum privacy and control.
 - [Msty](https://msty.app/) - Download & run models locally
 - [Cherry Studio](https://github.com/CherryHQ/cherry-studio) - Desktop AI app
 - [GPT4All](https://www.nomic.ai/gpt4all) - Privacy-focused local chatbot
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 #### 🎨 Advanced Interfaces
 - 🌟 **[SillyTavern](https://docs.sillytavern.app/)** - Feature-rich self-hosted interface
